@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import java.net.URL?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml/1" fx:controller="ua.kpi.personal.controller.LoginController">
+
+    <stylesheets>
+        <URL value="@/css/style.css" />
+    </stylesheets>
+
+    <children>
+        <VBox spacing="15" AnchorPane.leftAnchor="20" AnchorPane.rightAnchor="20" AnchorPane.topAnchor="20" AnchorPane.bottomAnchor="20">
+
+            <Label text="Особиста бухгалтерія" styleClass="title-label" />
+            
+            <Label fx:id="messageLabel"/>
+
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="Ім'я користувача:"/>
+                <TextField fx:id="usernameField" HBox.hgrow="ALWAYS"/>
+            </HBox>
+
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Label text="Пароль:"/>
+                <PasswordField fx:id="passwordField" HBox.hgrow="ALWAYS"/>
+            </HBox>
+
+            <HBox spacing="10" alignment="CENTER_LEFT">
+                <Button fx:id="loginButton" text="Вхід" onAction="#onLogin"/>
+                <Button fx:id="registerButton" text="Реєстрація" onAction="#onRegister"/>
+                
+                <Region HBox.hgrow="ALWAYS" />
+                <Hyperlink text="Забули пароль?" onAction="#onForgotPassword"/>
+            </HBox>
+        </VBox>
+    </children>
+</AnchorPane>

@@ -1,0 +1,9 @@
+target/
+.idea/
+*.iml
+.DS_Store
+.env
+**/config.properties
+
+# Java crash logs
+*.log

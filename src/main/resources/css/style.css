@@ -1,0 +1,299 @@
+.root {
+    -fx-primary-color: #8E7DFF;
+    -fx-secondary-color: #F6F3FF;
+    -fx-accent-color: #D4CCFF;
+    -fx-hover-color: derive(-fx-primary-color, 25%);
+
+    -fx-text-color: #3A3750;
+    -fx-light-text-color: #FFFFFF;
+
+    -fx-income-color: #48B95A;
+    -fx-expense-color: #D74646;
+
+    -fx-font-family: 'Poppins', 'Segoe UI', sans-serif;
+    -fx-font-size: 14px;
+
+    -fx-background-color: -fx-secondary-color;
+}
+
+/* ----------------------------------------------------
+    1. GENERAL ELEMENTS (Labels, Inputs)
+---------------------------------------------------- */
+
+.label {
+    -fx-text-fill: -fx-text-color;
+}
+
+.header-label {
+    -fx-font-size: 22px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #6A5CE6;
+}
+
+.subheader-label {
+    -fx-font-size: 14px;
+    -fx-font-weight: 500;
+    -fx-text-fill: #5E5878;
+}
+
+.title-label {
+    -fx-font-size: 22px;
+    -fx-font-weight: 700;
+    -fx-text-fill: #6A5CE6;
+}
+
+.text-field, .choice-box, .combo-box, .date-picker {
+    -fx-background-color: white;
+    -fx-border-color: #E2DCFA;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 8px 10px;
+}
+
+.text-field:focused, .choice-box:focused, .combo-box:focused, .date-picker:focused {
+    -fx-border-color: -fx-primary-color;
+    -fx-effect: dropshadow(gaussian, rgba(142,125,255,0.45), 10, 0, 0, 0);
+}
+
+/* ----------------------------------------------------
+    2. SIDEBAR
+---------------------------------------------------- */
+
+#sideBar {
+    -fx-background-color: -fx-primary-color;
+    -fx-padding: 22px 0;
+}
+
+#sideBar .button {
+    -fx-background-color: transparent;
+    -fx-text-fill: -fx-light-text-color;
+    -fx-padding: 12px 0 12px 22px;
+    -fx-font-size: 15px;
+    -fx-font-weight: 500;
+}
+
+#sideBar .button:hover {
+    -fx-background-color: rgba(255,255,255,0.15);
+    -fx-font-weight: 600;
+}
+
+#dashboardBtn {
+    -fx-background-color: -fx-accent-color;
+    -fx-text-fill: #3A3750;
+    -fx-font-weight: 600;
+}
+
+/* ----------------------------------------------------
+    3. BUTTONS (Standard & Special)
+---------------------------------------------------- */
+
+.button {
+    -fx-background-color: -fx-primary-color;
+    -fx-text-fill: white;
+    -fx-padding: 10px 24px;
+    -fx-font-weight: 600;
+    -fx-border-radius: 9px;
+    -fx-background-radius: 9px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.12), 12, 0, 0, 3);
+}
+
+.button:hover {
+    -fx-background-color: -fx-hover-color;
+}
+
+#logoutBtn {
+    -fx-background-color: #E25752;
+}
+#logoutBtn:hover {
+    -fx-background-color: derive(#E25752, 20%);
+}
+
+#backBtn {
+    -fx-background-color: transparent;
+    -fx-text-fill: -fx-primary-color;
+    -fx-border-color: -fx-primary-color;
+    -fx-border-width: 1.6px;
+    -fx-border-radius: 8px;
+    -fx-effect: none; /* Видалити тінь для плоского вигляду */
+}
+#backBtn:hover {
+    -fx-background-color: rgba(142,125,255,0.10);
+}
+
+/* ДОПОВНЕННЯ: Класи для зелених/червоних кнопок */
+.button-success {
+    -fx-background-color: -fx-income-color; /* #48B95A */
+    -fx-text-fill: -fx-light-text-color;
+}
+.button-success:hover {
+    -fx-background-color: derive(-fx-income-color, 20%);
+}
+
+.button-danger {
+    -fx-background-color: -fx-expense-color; /* #D74646 */
+    -fx-text-fill: -fx-light-text-color;
+}
+.button-danger:hover {
+    -fx-background-color: derive(-fx-expense-color, 20%);
+}
+
+/* ----------------------------------------------------
+    4. TABLE VIEW
+---------------------------------------------------- */
+
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: -fx-accent-color;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: -fx-accent-color;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #2E2A60;
+    -fx-font-weight: 700;
+    -fx-font-size: 14px;
+}
+
+.table-row-cell {
+    -fx-background-color: white;
+    -fx-border-color: #EEEAFB;
+    -fx-cell-size: 36px;
+}
+
+.table-row-cell:hover {
+    -fx-background-color: #F2EEFF;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #D8D0FF;
+    -fx-text-fill: #2E2A60;
+}
+
+/* ----------------------------------------------------
+    5. LIST VIEW
+---------------------------------------------------- */
+
+.list-view {
+    -fx-background-color: white;
+    -fx-border-color: #D9D3F7;
+    -fx-border-radius: 8px;
+}
+
+.list-cell {
+    -fx-background-color: white;
+    -fx-border-color: #EFEAFE;
+}
+
+.list-cell:selected {
+    -fx-background-color: #D8D0FF;
+}
+
+/* ----------------------------------------------------
+    6. MESSAGE LABEL (for errors/status)
+---------------------------------------------------- */
+
+#messageLabel {
+    -fx-font-weight: 700;
+    -fx-text-fill: #E25752;
+}
+
+/* ----------------------------------------------------
+    7. DASHBOARD CARDS
+---------------------------------------------------- */
+
+.card-vbox {
+    -fx-background-color: white;
+    -fx-border-color: #E8E3FF;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+    -fx-padding: 16px;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.06), 14, 0, 0, 4);
+}
+
+.income-card { -fx-background-color: #63D17B; }
+.expense-card { -fx-background-color: #E56863; }
+.networth-card { -fx-background-color: #F6B65A; }
+
+/* ДОПОВНЕННЯ: Стилі для тексту на кольорових картках */
+.header-label-white {
+    -fx-font-weight: 700;
+    -fx-font-size: 18px;
+    -fx-text-fill: -fx-light-text-color;
+}
+.subheader-label-white {
+    -fx-text-fill: -fx-light-text-color;
+}
+
+/* ----------------------------------------------------
+    8. CATEGORIES
+---------------------------------------------------- */
+
+.system-category-box {
+    -fx-background-color: #F4F0FF;
+}
+.system-category-box .label {
+    -fx-font-weight: bold;
+}
+
+/* ----------------------------------------------------
+    9. REPORTS
+---------------------------------------------------- */
+
+/* ДОПОВНЕННЯ: Стиль для мітки-резюме звіту */
+.summary-label {
+    -fx-font-weight: 700;
+    -fx-text-fill: #337ab7;
+}
+
+/* ----------------------------------------------------
+    10. FONT AWESOME (Icons)
+---------------------------------------------------- */
+
+.fa-icon {
+    -fx-font-family: "Font Awesome 6 Free";
+    -fx-font-weight: 900;
+    -fx-font-size: 18px;
+}
+
+/* ----------------------------------------------------
+    11. EXCHANGE RATES (Dashboard Cards)
+---------------------------------------------------- */
+
+/* Контейнер заголовка */
+.exchange-rate-title {
+    -fx-font-size: 18px;
+    -fx-font-weight: 700;
+    -fx-text-fill: -fx-primary-color;
+    -fx-padding: 6px 0 12px 0;
+}
+
+/* Картка для кожного курсу */
+.exchange-rate-item {
+    -fx-background-color: white;
+    -fx-border-color: -fx-accent-color;
+    -fx-border-radius: 12px;
+    -fx-background-radius: 12px;
+    -fx-padding: 10px 16px;
+    -fx-font-size: 14px;
+    -fx-font-weight: 600;
+    -fx-text-fill: -fx-text-color;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.08), 8, 0, 0, 2);
+    -fx-margin: 4px 0;
+}
+
+/* Ефект при наведенні */
+.exchange-rate-item:hover {
+    -fx-background-color: -fx-accent-color;
+    -fx-text-fill: #3A3750;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.12), 10, 0, 0, 3);
+}
+
+/* Додатково для візуального розділення карток */
+.exchange-rate-container {
+    -fx-spacing: 8px; /* відстань між картками */
+    -fx-padding: 8px 0;
+}
